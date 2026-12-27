@@ -1,0 +1,506 @@
+{
+ "cells": [
+  {
+   "problem": "example",
+   "method": "ACPH",
+   "tolerance": 0.1,
+   "first": true,
+   "work": 1450.9125360849062,
+   "missing": 0,
+   "instances": 20
+  },
+  {
+   "problem": "example",
+   "method": "ACPH",
+   "tolerance": 0.01,
+   "first": true,
+   "work": 2262.920603835036,
+   "missing": 0,
+   "instances": 20
+  },
+  {
+   "problem": "example",
+   "method": "ACPH",
+   "tolerance": 0.001,
+   "first": true,
+   "work": 3058.715808037278,
+   "missing": 0,
+   "instances": 20
+  },
+  {
+   "problem": "example",
+   "method": "MAID",
+   "tolerance": 0.1,
+   "first": false,
+   "work": 7919.298654135007,
+   "missing": 0,
+   "instances": 20
+  },
+  {
+   "problem": "example",
+   "method": "MAID",
+   "tolerance": 0.01,
+   "first": false,
+   "work": 15000.000000000056,
+   "missing": 20,
+   "instances": 20
+  },
+  {
+   "problem": "example",
+   "method": "MAID",
+   "tolerance": 0.001,
+   "first": false,
+   "work": 15000.000000000056,
+   "missing": 20,
+   "instances": 20
+  },
+  {
+   "problem": "example",
+   "method": "MAID, public code",
+   "tolerance": 0.1,
+   "first": false,
+   "work": 5160.076355965716,
+   "missing": 0,
+   "instances": 20
+  },
+  {
+   "problem": "example",
+   "method": "MAID, public code",
+   "tolerance": 0.01,
+   "first": false,
+   "work": 10298.395558183205,
+   "missing": 0,
+   "instances": 20
+  },
+  {
+   "problem": "example",
+   "method": "MAID, public code",
+   "tolerance": 0.001,
+   "first": false,
+   "work": 14100.662352208108,
+   "missing": 4,
+   "instances": 20
+  },
+  {
+   "problem": "example",
+   "method": "HOAG",
+   "tolerance": 0.1,
+   "first": false,
+   "work": 12655.326700063373,
+   "missing": 16,
+   "instances": 20
+  },
+  {
+   "problem": "example",
+   "method": "HOAG",
+   "tolerance": 0.01,
+   "first": false,
+   "work": 15000.000000000056,
+   "missing": 20,
+   "instances": 20
+  },
+  {
+   "problem": "example",
+   "method": "HOAG",
+   "tolerance": 0.001,
+   "first": false,
+   "work": 15000.000000000056,
+   "missing": 20,
+   "instances": 20
+  },
+  {
+   "problem": "example",
+   "method": "ACPH, uncorrected",
+   "tolerance": 0.1,
+   "first": false,
+   "work": 2291.7688704616285,
+   "missing": 0,
+   "instances": 20
+  },
+  {
+   "problem": "example",
+   "method": "ACPH, uncorrected",
+   "tolerance": 0.01,
+   "first": false,
+   "work": 4536.963570406035,
+   "missing": 0,
+   "instances": 20
+  },
+  {
+   "problem": "example",
+   "method": "ACPH, uncorrected",
+   "tolerance": 0.001,
+   "first": false,
+   "work": 6946.680738031175,
+   "missing": 0,
+   "instances": 20
+  },
+  {
+   "problem": "tv",
+   "method": "ACPH",
+   "tolerance": 0.1,
+   "first": true,
+   "work": 94.5753530102005,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "tv",
+   "method": "ACPH",
+   "tolerance": 0.01,
+   "first": false,
+   "work": 223.7182642964223,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "tv",
+   "method": "ACPH",
+   "tolerance": 0.001,
+   "first": true,
+   "work": 736.754473995776,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "tv",
+   "method": "MAID",
+   "tolerance": 0.1,
+   "first": false,
+   "work": 385.72182970149925,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "tv",
+   "method": "MAID",
+   "tolerance": 0.01,
+   "first": false,
+   "work": 822.4638842072441,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "tv",
+   "method": "MAID",
+   "tolerance": 0.001,
+   "first": false,
+   "work": 5999.999999999995,
+   "missing": 5,
+   "instances": 5
+  },
+  {
+   "problem": "tv",
+   "method": "MAID, public code",
+   "tolerance": 0.1,
+   "first": false,
+   "work": 1520.6861543389166,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "tv",
+   "method": "MAID, public code",
+   "tolerance": 0.01,
+   "first": false,
+   "work": 1857.9469995226368,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "tv",
+   "method": "MAID, public code",
+   "tolerance": 0.001,
+   "first": false,
+   "work": 4127.729134233293,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "tv",
+   "method": "HOAG",
+   "tolerance": 0.1,
+   "first": false,
+   "work": 108.99999999999997,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "tv",
+   "method": "HOAG",
+   "tolerance": 0.01,
+   "first": true,
+   "work": 208.15491679979996,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "tv",
+   "method": "HOAG",
+   "tolerance": 0.001,
+   "first": false,
+   "work": 3821.987987648408,
+   "missing": 1,
+   "instances": 5
+  },
+  {
+   "problem": "tv",
+   "method": "DFO-LS",
+   "tolerance": 0.1,
+   "first": false,
+   "work": 477.9320832908784,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "tv",
+   "method": "DFO-LS",
+   "tolerance": 0.01,
+   "first": false,
+   "work": 1283.5367523458267,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "tv",
+   "method": "DFO-LS",
+   "tolerance": 0.001,
+   "first": false,
+   "work": 5348.351551089487,
+   "missing": 2,
+   "instances": 5
+  },
+  {
+   "problem": "tv",
+   "method": "ACPH, uncorrected",
+   "tolerance": 0.1,
+   "first": false,
+   "work": 100.4234466412675,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "tv",
+   "method": "ACPH, uncorrected",
+   "tolerance": 0.01,
+   "first": false,
+   "work": 213.38534847726325,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "tv",
+   "method": "ACPH, uncorrected",
+   "tolerance": 0.001,
+   "first": false,
+   "work": 887.8102859150739,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "deblurring",
+   "method": "ACPH",
+   "tolerance": 0.1,
+   "first": true,
+   "work": 60.14156539660124,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "deblurring",
+   "method": "ACPH",
+   "tolerance": 0.01,
+   "first": true,
+   "work": 143.17490796122647,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "deblurring",
+   "method": "ACPH",
+   "tolerance": 0.001,
+   "first": true,
+   "work": 983.0478326181548,
+   "missing": 1,
+   "instances": 5
+  },
+  {
+   "problem": "deblurring",
+   "method": "MAID",
+   "tolerance": 0.1,
+   "first": false,
+   "work": 117.59504235638418,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "deblurring",
+   "method": "MAID",
+   "tolerance": 0.01,
+   "first": false,
+   "work": 333.06814283964957,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "deblurring",
+   "method": "MAID",
+   "tolerance": 0.001,
+   "first": false,
+   "work": 2960.554237644934,
+   "missing": 3,
+   "instances": 5
+  },
+  {
+   "problem": "deblurring",
+   "method": "MAID, public code",
+   "tolerance": 0.1,
+   "first": false,
+   "work": 396.2690439012424,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "deblurring",
+   "method": "MAID, public code",
+   "tolerance": 0.01,
+   "first": false,
+   "work": 599.0652638483074,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "deblurring",
+   "method": "MAID, public code",
+   "tolerance": 0.001,
+   "first": false,
+   "work": 2367.8330732941563,
+   "missing": 1,
+   "instances": 5
+  },
+  {
+   "problem": "deblurring",
+   "method": "HOAG",
+   "tolerance": 0.1,
+   "first": false,
+   "work": 92.19264665530972,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "deblurring",
+   "method": "HOAG",
+   "tolerance": 0.01,
+   "first": false,
+   "work": 473.7761252769261,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "deblurring",
+   "method": "HOAG",
+   "tolerance": 0.001,
+   "first": false,
+   "work": 2532.636264867983,
+   "missing": 2,
+   "instances": 5
+  },
+  {
+   "problem": "deblurring",
+   "method": "ACPH, uncorrected",
+   "tolerance": 0.1,
+   "first": false,
+   "work": 62.55042955542783,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "deblurring",
+   "method": "ACPH, uncorrected",
+   "tolerance": 0.01,
+   "first": false,
+   "work": 174.21438216993948,
+   "missing": 0,
+   "instances": 5
+  },
+  {
+   "problem": "deblurring",
+   "method": "ACPH, uncorrected",
+   "tolerance": 0.001,
+   "first": false,
+   "work": 1036.9716357295092,
+   "missing": 0,
+   "instances": 5
+  }
+ ],
+ "mean": {
+  "ACPH": 478.9079185663649,
+  "ACPH, uncorrected": 629.5246268095527
+ },
+ "ratio": {
+  "example 0.1": 0.6330972354086695,
+  "example 0.01": 0.49877425038096934,
+  "example 0.001": 0.44031328391006175,
+  "tv 0.1": 0.9417656550670128,
+  "tv 0.01": 1.0484237361791502,
+  "tv 0.001": 0.8298557537395466,
+  "deblurring 0.1": 0.9614892467414308,
+  "deblurring 0.01": 0.8218317350031688,
+  "deblurring 0.001": 0.9479987675136176
+ },
+ "psnr": {
+  "data tv": 19.99428483580695,
+  "ACPH tv": 27.583747443925013,
+  "MAID tv": 27.55515975356848,
+  "MAID, public code tv": 27.57744698704044,
+  "HOAG tv": 27.56884387810507,
+  "DFO-LS tv": 27.559542976681183,
+  "data deblurring": 26.83688449547151,
+  "ACPH deblurring": 27.983452848882752,
+  "MAID deblurring": 27.983953737211387,
+  "MAID, public code deblurring": 27.991606348853832,
+  "HOAG deblurring": 27.983905765080625
+ },
+ "accuracy": {
+  "ACPH": {
+   "steps": 2024,
+   "slope": 0.9880140524983815,
+   "work": {
+    "5.6e+00": 33.5,
+    "1.8e+00": 38.0,
+    "5.6e-01": 34.0,
+    "1.8e-01": 33.0,
+    "5.6e-02": 33.0,
+    "1.8e-02": 33.0,
+    "5.6e-03": 32.0,
+    "1.8e-03": 32.5,
+    "5.6e-04": 31.0,
+    "1.8e-04": 32.0,
+    "5.6e-05": 31.0,
+    "1.8e-05": 31.0,
+    "5.6e-06": 31.0,
+    "1.8e-06": 32.0
+   }
+  },
+  "ACPH, uncorrected": {
+   "steps": 3182,
+   "slope": 1.9896044446163021,
+   "work": {
+    "5.6e+00": 47.0,
+    "1.8e+00": 47.0,
+    "5.6e-01": 44.0,
+    "1.8e-01": 48.0,
+    "5.6e-02": 55.0,
+    "1.8e-02": 59.0,
+    "5.6e-03": 64.0,
+    "1.8e-03": 75.0,
+    "5.6e-04": 77.0,
+    "1.8e-04": 87.0,
+    "5.6e-05": 90.0,
+    "1.8e-05": 99.0,
+    "5.6e-06": 102.0,
+    "1.8e-06": 111.0
+   }
+  }
+ }
+}

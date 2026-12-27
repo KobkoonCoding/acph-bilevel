@@ -1,0 +1,156 @@
+problem,method,seed,work until 0.1,work until 0.01,work until 0.001
+deblurring,ACPH,11,62,91,521
+deblurring,ACPH,12,57,278,
+deblurring,ACPH,13,63,94,563
+deblurring,ACPH,14,57,275,1149
+deblurring,ACPH,15,62,92,908
+deblurring,"ACPH, uncorrected",11,60,113,552
+deblurring,"ACPH, uncorrected",12,65,327,2051
+deblurring,"ACPH, uncorrected",13,62,117,782
+deblurring,"ACPH, uncorrected",14,66,320,1775
+deblurring,"ACPH, uncorrected",15,60,116,763
+deblurring,HOAG,11,91,282,1597
+deblurring,HOAG,12,94,900,
+deblurring,HOAG,13,91,304,2493
+deblurring,HOAG,14,93,902,
+deblurring,HOAG,15,92,343,2908
+deblurring,MAID,11,118,202,2822
+deblurring,MAID,12,123,674,
+deblurring,MAID,13,119,207,2985
+deblurring,MAID,14,124,720,
+deblurring,MAID,15,105,202,
+deblurring,"MAID, public code",11,379,443,1630
+deblurring,"MAID, public code",12,425,786,3000
+deblurring,"MAID, public code",13,380,446,2186
+deblurring,"MAID, public code",14,419,1109,
+deblurring,"MAID, public code",15,381,448,2321
+example,ACPH,4001,1649,2094,2971
+example,ACPH,4002,1481,2413,2459
+example,ACPH,4003,1429,2307,3143
+example,ACPH,4004,1361,2213,3301
+example,ACPH,4005,1781,2393,3249
+example,ACPH,4006,1477,2186,3050
+example,ACPH,4007,1518,2495,3364
+example,ACPH,4008,1507,2521,3272
+example,ACPH,4009,1350,1977,2711
+example,ACPH,4010,1237,2242,2857
+example,ACPH,4011,1237,1971,3207
+example,ACPH,4012,1315,2501,3186
+example,ACPH,4013,1419,2213,3026
+example,ACPH,4014,1526,2351,2926
+example,ACPH,4015,1033,2426,2995
+example,ACPH,4016,1644,2118,3262
+example,ACPH,4017,1344,2170,3007
+example,ACPH,4018,1526,2224,3143
+example,ACPH,4019,1426,2483,3064
+example,ACPH,4020,2047,2087,3135
+example,"ACPH, uncorrected",4001,2468,5013,7307
+example,"ACPH, uncorrected",4002,2790,4447,6350
+example,"ACPH, uncorrected",4003,2408,5134,7074
+example,"ACPH, uncorrected",4004,2728,5488,7868
+example,"ACPH, uncorrected",4005,2885,4554,7765
+example,"ACPH, uncorrected",4006,2442,5083,5954
+example,"ACPH, uncorrected",4007,2143,4377,7613
+example,"ACPH, uncorrected",4008,2234,3470,7025
+example,"ACPH, uncorrected",4009,3268,3391,6990
+example,"ACPH, uncorrected",4010,1471,4196,6116
+example,"ACPH, uncorrected",4011,2098,5112,7270
+example,"ACPH, uncorrected",4012,2592,5577,7505
+example,"ACPH, uncorrected",4013,2282,5702,7361
+example,"ACPH, uncorrected",4014,2372,5870,7173
+example,"ACPH, uncorrected",4015,2767,4171,6064
+example,"ACPH, uncorrected",4016,2452,4313,6913
+example,"ACPH, uncorrected",4017,1572,4717,6432
+example,"ACPH, uncorrected",4018,1683,3045,6612
+example,"ACPH, uncorrected",4019,2056,4164,7064
+example,"ACPH, uncorrected",4020,2005,4233,6914
+example,HOAG,4001,,,
+example,HOAG,4002,,,
+example,HOAG,4003,,,
+example,HOAG,4004,,,
+example,HOAG,4005,,,
+example,HOAG,4006,,,
+example,HOAG,4007,,,
+example,HOAG,4008,,,
+example,HOAG,4009,,,
+example,HOAG,4010,5410,,
+example,HOAG,4011,,,
+example,HOAG,4012,,,
+example,HOAG,4013,8724,,
+example,HOAG,4014,,,
+example,HOAG,4015,5653,,
+example,HOAG,4016,,,
+example,HOAG,4017,6336,,
+example,HOAG,4018,,,
+example,HOAG,4019,,,
+example,HOAG,4020,,,
+example,MAID,4001,7455,,
+example,MAID,4002,8730,,
+example,MAID,4003,9564,,
+example,MAID,4004,6929,,
+example,MAID,4005,9254,,
+example,MAID,4006,8022,,
+example,MAID,4007,7677,,
+example,MAID,4008,10224,,
+example,MAID,4009,8714,,
+example,MAID,4010,4220,,
+example,MAID,4011,7808,,
+example,MAID,4012,10221,,
+example,MAID,4013,7193,,
+example,MAID,4014,8264,,
+example,MAID,4015,5899,,
+example,MAID,4016,9853,,
+example,MAID,4017,6671,,
+example,MAID,4018,7329,,
+example,MAID,4019,9384,,
+example,MAID,4020,8052,,
+example,"MAID, public code",4001,5053,9377,13620
+example,"MAID, public code",4002,5986,8869,14961
+example,"MAID, public code",4003,4832,10825,12954
+example,"MAID, public code",4004,5610,7697,14415
+example,"MAID, public code",4005,5348,8991,14288
+example,"MAID, public code",4006,5151,9487,14530
+example,"MAID, public code",4007,4790,9978,11647
+example,"MAID, public code",4008,6283,9743,15000
+example,"MAID, public code",4009,5839,10239,12795
+example,"MAID, public code",4010,4338,7461,12891
+example,"MAID, public code",4011,5754,11205,
+example,"MAID, public code",4012,6148,10164,14631
+example,"MAID, public code",4013,5555,14830,14830
+example,"MAID, public code",4014,3835,11841,14843
+example,"MAID, public code",4015,5492,10614,12654
+example,"MAID, public code",4016,4798,9197,
+example,"MAID, public code",4017,3669,10061,14375
+example,"MAID, public code",4018,5312,14261,
+example,"MAID, public code",4019,5101,10710,14303
+example,"MAID, public code",4020,5269,13673,
+tv,ACPH,11,97,126,522
+tv,ACPH,12,96,1262,1512
+tv,ACPH,13,92,122,608
+tv,ACPH,14,96,314,1012
+tv,ACPH,15,92,92,447
+tv,"ACPH, uncorrected",11,106,136,731
+tv,"ACPH, uncorrected",12,90,694,908
+tv,"ACPH, uncorrected",13,101,132,997
+tv,"ACPH, uncorrected",14,100,335,1201
+tv,"ACPH, uncorrected",15,106,106,694
+tv,DFO-LS,11,373,823,5310
+tv,DFO-LS,12,1303,2487,
+tv,DFO-LS,13,375,1082,4696
+tv,DFO-LS,14,361,1916,
+tv,DFO-LS,15,379,821,4875
+tv,HOAG,11,109,141,2995
+tv,HOAG,12,109,351,5734
+tv,HOAG,13,109,141,3624
+tv,HOAG,14,109,448,
+tv,HOAG,15,109,125,2184
+tv,MAID,11,473,885,
+tv,MAID,12,431,1003,
+tv,MAID,13,477,892,
+tv,MAID,14,271,1467,
+tv,MAID,15,324,324,
+tv,"MAID, public code",11,2052,2052,4764
+tv,"MAID, public code",12,1393,2609,5718
+tv,"MAID, public code",13,1831,1831,2690
+tv,"MAID, public code",14,1250,1563,4622
+tv,"MAID, public code",15,1243,1445,3538

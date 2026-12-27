@@ -1,0 +1,12 @@
+\begin{table}[!htbp]\centering\footnotesize\setlength{\tabcolsep}{4pt}\setlength{\belowcaptionskip}{6pt}
+\caption{Evaluations until the tolerance is reached and kept, geometric means over 20 instances of the quadratic example and 5 training sets of each image problem. The tolerance is for $\norm{\nabla F(\theta_k)}$ in the example and for the relative gap $(F(\theta_k)-F_{\rm best})/F_{\rm best}$ in the image problems. The sign $>$ means that some instances do not reach the tolerance within the budget and are counted with the budget, a dash that no instance reaches it. The smallest number is printed in bold. DFO-LS is used only for the problem with two hyperparameters.}\label{tab:work}
+\begin{tabular}{@{}lrrrrrrrrr@{}}\toprule
+ & \multicolumn{3}{c}{Quadratic example} & \multicolumn{3}{c}{TV denoising} & \multicolumn{3}{c}{Deblurring}\\ \cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(l){8-10}
+tolerance & $10^{-1}$ & $10^{-2}$ & $10^{-3}$ & $10^{-1}$ & $10^{-2}$ & $10^{-3}$ & $10^{-1}$ & $10^{-2}$ & $10^{-3}$\\ \midrule
+ACPH & \textbf{1264} & \textbf{2029} & \textbf{2631} & 87 & 118 & \textbf{222} & \textbf{74} & \textbf{160} & \textbf{737}\\
+MAID & 7862 & -- & -- & 166 & 418 & $>$2169 & 132 & 393 & $>$3000\\
+MAID, public code & 5320 & $>$10595 & $>$14590 & 1511 & 1565 & $>$3825 & 429 & 652 & $>$2175\\
+HOAG & $>$12287 & -- & -- & 64 & \textbf{94} & 334 & 155 & 669 & $>$2843\\
+DFO-LS &  &  &  & \textbf{40} & 949 & 1653 &  &  & \\
+\bottomrule\end{tabular}
+\end{table}

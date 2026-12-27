@@ -1,0 +1,10 @@
+\begin{table}[!htbp]\centering\footnotesize\setlength{\tabcolsep}{4pt}\setlength{\belowcaptionskip}{6pt}
+\caption{ACPH with and without the correction of the values, all other parts of the method equal. Evaluations as in \cref{tab:work}, last column: geometric mean over the nine columns.}\label{tab:ablation}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}\toprule
+ & \multicolumn{3}{c}{Quadratic example} & \multicolumn{3}{c}{TV denoising} & \multicolumn{3}{c}{Deblurring} & \\ \cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(l){8-10}
+tolerance & $10^{-1}$ & $10^{-2}$ & $10^{-3}$ & $10^{-1}$ & $10^{-2}$ & $10^{-3}$ & $10^{-1}$ & $10^{-2}$ & $10^{-3}$ & mean\\ \midrule
+with correction & 1451 & 2263 & 3059 & 95 & 224 & 737 & 60 & 143 & $>$983 & 479\\
+without correction & 2292 & 4537 & 6947 & 100 & 213 & 888 & 63 & 174 & 1037 & 630\\
+ratio & 0.63 & 0.50 & 0.44 & 0.94 & 1.05 & 0.83 & 0.96 & 0.82 & 0.95 & 0.76\\
+\bottomrule\end{tabular}
+\end{table}
